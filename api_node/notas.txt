@@ -1,0 +1,5 @@
+Set-ExecutionPolicy RemoteSigned
+npm init -y
+npm install dotenv express mysql2 cors
+npm install
+npm start
